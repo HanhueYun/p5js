@@ -1,0 +1,75 @@
+/* style.css 파일 내용 (최종 해결 솔루션) */
+
+/* 🌟 모든 요소에 box-sizing 적용하여 안정적인 너비 계산 보장 */
+* {
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    border-bottom: 2px solid #3498db;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+/* Projects 섹션: 2열 가로 배열의 컨테이너 */
+#projects {
+    display: flex;
+    flex-wrap: wrap; 
+    max-width: 800px; 
+    margin: 0 auto; 
+    padding: 10px;
+}
+
+/* 각 프로젝트 항목 스타일: 50% 너비 고정 */
+.project {
+    /* 🌟 2열 강제: box-sizing 덕분에 정확히 50% 너비를 차지한다 */
+    width: 50%; 
+    height: 250px; 
+    
+    /* 🌟 마진을 0으로 설정하여 너비 초과를 완전히 방지한다 */
+    margin: 0; 
+    padding: 10px; /* 네모 내부 여백 및 간격 확보 */
+
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    /* 텍스트 중앙 정렬 */
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.project a {
+    text-decoration: none;
+    color: #3498db;
+    font-size: 1.4em;
+    font-weight: bold;
+    padding: 20px;
+    display: block; 
+}
+
+.project a:hover {
+    color: #2980b9;
+}
